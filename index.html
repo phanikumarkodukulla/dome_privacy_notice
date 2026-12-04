@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Dome – Coworker, an Android coding and learning companion.">
+  <title>Privacy Policy | Dome – Coworker</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #101112;
+      --panel: #191b1e;
+      --text: #f2e7d3;
+      --muted: #b6b2aa;
+      --accent: #64d2ff;
+      --line: #34383d;
+      --notice: #242342;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --page: #f5f7fa;
+        --panel: #fff;
+        --text: #1e2935;
+        --muted: #596674;
+        --accent: #087fa6;
+        --line: #d0d8e2;
+        --notice: #e7f2f8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(820px, calc(100% - 32px));
+      margin: 48px auto;
+    }
+
+    header, article, footer {
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--panel);
+      padding: clamp(20px, 5vw, 36px);
+    }
+
+    header { margin-bottom: 18px; }
+    article { margin-bottom: 18px; }
+    footer { color: var(--muted); font-size: 14px; }
+
+    h1, h2 { line-height: 1.25; }
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 7vw, 42px); }
+    h2 { margin: 0 0 12px; font-size: 21px; }
+    p { margin: 10px 0; }
+    ul { padding-left: 22px; }
+    li + li { margin-top: 6px; }
+    a { color: var(--accent); overflow-wrap: anywhere; }
+    .eyebrow, .muted, .updated { color: var(--muted); }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .notice {
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      background: var(--notice);
+      padding: 14px 16px;
+    }
+
+    @media (max-width: 520px) {
+      main { margin: 16px auto; }
+      header, article, footer { border-radius: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Dome – Coworker · Privacy</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: December 4, 2026</p>
+      <p>This policy explains how the Dome – Coworker Android app stores and shares information when you use its coding, chat, learning, and profile features.</p>
+      <p class="notice"><strong>Before publishing:</strong> replace the developer and contact placeholders below with real details, then host this page at a public HTTPS address. Do not publish it with placeholders.</p>
+    </header>
+
+    <article>
+      <h2>Developer and contact</h2>
+      <p><strong>Developer/publisher:</strong> [Replace with your legal name or organization]</p>
+      <p><strong>Privacy contact:</strong> [Replace with a monitored support email address]</p>
+    </article>
+
+    <article>
+      <h2>Information the app stores</h2>
+      <p>Dome stores app data on your device to provide its features. Depending on what you enter or use, this can include:</p>
+      <ul>
+        <li>Your optional display name, profile-photo reference, and LeetCode username.</li>
+        <li>Personal to-dos, daily problem plans, solved-problem and streak history, and cached public LeetCode profile information.</li>
+        <li>Chat messages, prompts, attached problem references, and generated code or explanations.</li>
+        <li>App preferences, notification settings, and locally stored notification history.</li>
+        <li>Provider configuration, including API keys or tokens. Provider credentials are stored using Android encrypted preferences and are excluded from the app's configured Android backup rules.</li>
+      </ul>
+      <p>The app does not require an account, does not ask for your LeetCode password, and has no app-owned account server.</p>
+    </article>
+
+    <article>
+      <h2>AI features and information shared with providers</h2>
+      <p>If you use a cloud AI provider, the app sends the prompt and relevant problem statement, code, or chat context to the selected provider to generate a response. If that provider fails, the app may try other providers you have configured. Depending on your settings, recipients can include Hugging Face Spaces, Google Gemini, Groq, OpenAI, or an OpenAI-compatible service whose endpoint you entered.</p>
+      <p>The app also sends the corresponding provider API key or token to that service to authorize the request. The app's configured provider requests use HTTPS. The app does not control whether an external provider stores or reviews requests, or how long it retains them. Review the privacy and retention terms of each provider you enable. Clearing chat history in Dome does not delete copies already received by a provider.</p>
+      <p>If you choose an on-device AI model, inference runs on your device instead of being sent to a cloud AI provider. Chat messages are still stored in Dome's local database.</p>
+    </article>
+
+    <article>
+      <h2>LeetCode and other network services</h2>
+      <p>If you enter a LeetCode username, Dome sends it to LeetCode to request public profile and activity information. The app caches some returned profile data on your device. Dome does not request your LeetCode password or log in to your LeetCode account.</p>
+      <p>Network services that receive requests may also receive the connection's IP address and standard request metadata. Those services may use their own logging or location-inference practices. Dome does not request precise or approximate device location.</p>
+    </article>
+
+    <article>
+      <h2>Backups and exports</h2>
+      <p>Android app backup is enabled. Subject to your Android backup and device-transfer settings, app data other than the excluded encrypted provider-credentials file may be included in system backups. Android controls the backup transport and retention.</p>
+      <p>Dome also lets you create a local JSON backup through Android's file picker. It can contain your catalog, plans, todos, learning history, conversations, preferences, notification history, and profile photo. Provider API keys are not included. The destination is chosen by you and may be a cloud storage provider; that provider's terms then apply.</p>
+    </article>
+
+    <article>
+      <h2>Support and feedback</h2>
+      <p>Bug reports and feedback are not sent automatically. If support email is configured, the app opens an email draft containing the text you entered. You review and send it using your email app. App version and device manufacturer, model, and Android API level are included only if you opt in to adding device details. Your email provider controls delivery and retention.</p>
+      <p>The app does not include an analytics or crash-reporting service that automatically sends usage analytics or crash reports to the developer.</p>
+    </article>
+
+    <article>
+      <h2>Retention and your choices</h2>
+      <ul>
+        <li>Local app data remains until you clear it, clear the app's storage, or uninstall the app. Android backups and exported files may remain separately under the relevant backup or storage provider's retention rules.</li>
+        <li>Settings provides separate actions to clear saved AI conversations, learning history, and cached data. These actions affect local app data and do not erase provider-side copies or backups.</li>
+        <li>You can change or remove provider credentials in Profile. Contact an AI provider or LeetCode directly to ask about data it retains; Dome cannot submit deletion requests or guarantee the result for those services.</li>
+        <li>Dome does not automatically delete data after a fixed period and does not provide account deletion because the app has no user-account system.</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2>Security</h2>
+      <p>Provider credentials are stored in Android encrypted preferences. App-managed network requests use HTTPS, including the configurable OpenAI-compatible endpoint. No method of storage or transmission can be guaranteed completely secure; external providers and user-selected backup or email services have their own security practices.</p>
+    </article>
+
+    <article>
+      <h2>Changes to this policy</h2>
+      <p>This policy may be updated when the app's data practices change. The effective date at the top of the page will be revised when an update is published. Review the hosted policy periodically.</p>
+    </article>
+
+    <footer>
+      <p>Policy for Dome – Coworker, Android package <code>com.kuttyco.app</code>.</p>
+      <p>Questions: [Replace with the same monitored privacy contact email listed above]</p>
+    </footer>
+  </main>
+</body>
+</html>
